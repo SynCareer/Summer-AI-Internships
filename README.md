@@ -1,15 +1,13 @@
-# 2027 AI Jobs & Internships
+# Summer 2027 AI Jobs & Internships
 
-Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more) and refreshed daily. Last update: <!-- AUTO:DATE_START -->2026-12-08 04:54 UTC<!-- AUTO:DATE_END -->.
+🔍 Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more) and refreshed every hour. Last update: <!-- AUTO:DATE_START -->2026-12-08 08:52 UTC<!-- AUTO:DATE_END -->.
 
-Showing **<!-- AUTO:JOBS_TEXT_START -->1,007<!-- AUTO:JOBS_TEXT_END --> open roles** from **<!-- AUTO:COMPANIES_TEXT_START -->324<!-- AUTO:COMPANIES_TEXT_END --> companies**: <!-- AUTO:JOBS_24H_START -->12<!-- AUTO:JOBS_24H_END --> added in the last 24h, <!-- AUTO:JOBS_3D_START -->25<!-- AUTO:JOBS_3D_END --> in 3d, and <!-- AUTO:JOBS_7D_START -->78<!-- AUTO:JOBS_7D_END --> in 7d. We collect AI Engineering, Machine Learning, Generative AI, and related roles.
+📊 Showing **<!-- AUTO:JOBS_TEXT_START -->1,007<!-- AUTO:JOBS_TEXT_END --> open roles** from **<!-- AUTO:COMPANIES_START -->0<!-- AUTO:COMPANIES_END --> companies**: 🔥 <!-- AUTO:JOBS_24H_START -->12<!-- AUTO:JOBS_24H_END --> added in the last 24h, <!-- AUTO:JOBS_3D_START -->25<!-- AUTO:JOBS_3D_END --> in 3d, and <!-- AUTO:JOBS_7D_START -->78<!-- AUTO:JOBS_7D_END --> in 7d. We collect AI Engineering, Machine Learning, Generative AI, and related roles.
 
-This list includes all open roles. For advanced filters (by salary, location, company size), company pages and detailed H-1B sponsorship history, visit: [SynCareer.com](https://syncareer.com).
+⚡ This list includes all open roles. For advanced filters (by salary, location, company size), company pages and detailed H-1B sponsorship history, visit: [SynCareer.com](https://syncareer.com).
 
 **H-1B column:** 🟢 Yes / 🔴 No = whether the employer historically sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
-| Company | Role | Location | Salary | H-1B | Posted |
-| :--- | :--- | :--- | :--- | :---: | :---: |
 <!-- AUTO:RECENT_START -->
 | Company | Position | Location | Salary | H-1B | Age |
 | :--- | :--- | :--- | :--- | :---: | :---: |
