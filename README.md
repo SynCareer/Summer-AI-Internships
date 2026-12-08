@@ -1,1 +1,1 @@
-# Summer-AI-Internships
+# Summer-AI-Internships US
