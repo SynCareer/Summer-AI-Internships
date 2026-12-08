@@ -1,25 +1,15 @@
-<div align="center">
-
 # 2027 AI Jobs & Internships
 
-**A curated list of AI jobs in the US. All roles are included, with H-1B sponsorship insights.**
+Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more) and refreshed daily. Last update: <!-- AUTO:DATE_START -->2026-12-08 04:54 UTC<!-- AUTO:DATE_END -->.
 
-[![Updated](https://img.shields.io/badge/updated-daily-2563EB?style=flat-square)](./)
-![Locations](https://img.shields.io/badge/locations-US%20-2ea44f?style=flat-square)
-![Focus](https://img.shields.io/badge/focus-AI%20Jobs-purple?style=flat-square)
-![H1B](https://img.shields.io/badge/H--1B-Sponsorship-orange?style=flat-square)
+Showing **<!-- AUTO:JOBS_TEXT_START -->1,007<!-- AUTO:JOBS_TEXT_END --> open roles** from **<!-- AUTO:COMPANIES_TEXT_START -->324<!-- AUTO:COMPANIES_TEXT_END --> companies**: <!-- AUTO:JOBS_24H_START -->12<!-- AUTO:JOBS_24H_END --> added in the last 24h, <!-- AUTO:JOBS_3D_START -->25<!-- AUTO:JOBS_3D_END --> in 3d, and <!-- AUTO:JOBS_7D_START -->78<!-- AUTO:JOBS_7D_END --> in 7d. We collect AI Engineering, Machine Learning, Generative AI, and related roles.
 
-</div>
+This list includes all open roles. For advanced filters (by salary, location, company size), company pages and detailed H-1B sponsorship history, visit: [SynCareer.com](https://syncareer.com).
 
----
+**H-1B column:** 🟢 Yes / 🔴 No = whether the employer historically sponsors an H-1B visa for the role. A model reads each posting; it is a screen, not a guarantee.
 
-## Recent Openings
-
-Showing **<!-- AUTO:JOBS_TEXT_START -->1,007<!-- AUTO:JOBS_TEXT_END -->** open roles from **<!-- AUTO:COMPANIES_TEXT_END -->0<!-- AUTO:COMPANIES_TEXT_END -->** companies. 
-🔥 **Updated:** <!-- AUTO:JOBS_24H_START -->12<!-- AUTO:JOBS_24H_END --> in last 24h · <!-- AUTO:JOBS_3D_START -->25<!-- AUTO:JOBS_3D_END --> in 3d · <!-- AUTO:JOBS_7D_START -->78<!-- AUTO:JOBS_7D_END --> in 7d.
-
-*(Legend: 🟢 Yes / 🟡 Likely = historically sponsors H-1B. 🔴 = Unlikely or no sponsorship. A screen, not a guarantee.)*
-
+| Company | Role | Location | Salary | H-1B | Posted |
+| :--- | :--- | :--- | :--- | :---: | :---: |
 <!-- AUTO:RECENT_START -->
 | Company | Position | Location | Salary | H-1B | Age |
 | :--- | :--- | :--- | :--- | :---: | :---: |
@@ -1032,23 +1022,3 @@ Showing **<!-- AUTO:JOBS_TEXT_START -->1,007<!-- AUTO:JOBS_TEXT_END -->** open r
 | [**Meta**](https://syncareer.com/company/a100007-meta?utm_source=github) | [Research Scientist Intern, Audio Quality with AI (PhD)](https://syncareer.com/job/d8b04dcc47b1913cec203290ae609c07?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Redmond, Washington | USD 8k - USD 12k | 🟢 | 179d |
 
 <!-- AUTO:RECENT_END -->
-
----
-
-## 🔍 Looking for Advanced Filters?
-This repository is designed for quick browsing via GitHub. If you want to dive deeper, check out our interactive job board:
-
-**[SynCareer.com (Free)](https://syncareer.com)**
-
-- Filter jobs by H-1B sponsorship history
-- Search by company and location
-- Compare salary ranges
-- Explore opportunities by job category
-
----
-
-## About
-
-This repository automatically scrapes public job boards (Greenhouse, Workday, Lever, etc.) to collect **Artificial Intelligence, Machine Learning, Generative AI, and related opportunities**.
-
-*Disclaimer: This is an independently maintained job resource. Job availability, salary information, and visa sponsorship policies may change without notice. Always refer to the employer's official career page for the latest details.*
