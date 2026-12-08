@@ -1,39 +1,24 @@
 <div align="center">
 
-# 2027 AI Jobs, Internships & New Grad Opportunities
+# 2027 AI Jobs & Internships
 
-**A curated list of AI jobs in the US, with a focus on H-1B sponsoring employers.**
+**A curated list of AI jobs in the US. All roles are included, with H-1B sponsorship insights.**
 
 [![Updated](https://img.shields.io/badge/updated-daily-2563EB?style=flat-square)](./)
 ![Locations](https://img.shields.io/badge/locations-US%20-2ea44f?style=flat-square)
 ![Focus](https://img.shields.io/badge/focus-AI%20Jobs-purple?style=flat-square)
 ![H1B](https://img.shields.io/badge/H--1B-Sponsorship-orange?style=flat-square)
 
-[Job Lists](#recent-openings) · [Updates](#updates) · [About](#about)
-
 </div>
 
 ---
 
-## Overview
-
-This repository collects **Artificial Intelligence, Machine Learning, Generative AI, and related opportunities**, with additional information about companies' H-1B sponsorship history.
-
-From AI Engineers and Machine Learning Engineers to LLM, AI Research, and Applied AI roles, the goal is simple: make it easier to discover relevant openings without checking dozens of job boards and company career pages.
-
-- **Updated:** <!-- AUTO:JOBS_24H_START -->12<!-- AUTO:JOBS_24H_END --> in last 24h · <!-- AUTO:JOBS_3D_START -->25<!-- AUTO:JOBS_3D_END --> in 3d · <!-- AUTO:JOBS_7D_START -->78<!-- AUTO:JOBS_7D_END --> in 7d
-
-- **<!-- AUTO:JOBS_TEXT_START -->1,007<!-- AUTO:JOBS_TEXT_END -->** job listings
-- **<!-- AUTO:COMPANIES_TEXT_START -->324<!-- AUTO:COMPANIES_TEXT_END -->** companies
-- **Daily updates**
-- Internship, New Grad, and Experienced positions
-- Company-level H-1B sponsorship information
-
-**⭐ Star this repo to keep the list one click away.**
-
 ## Recent Openings
 
-Latest AI opportunities added to the list, including AI Engineering, Machine Learning, Generative AI, and AI Research roles.
+Showing **<!-- AUTO:JOBS_TEXT_START -->1,007<!-- AUTO:JOBS_TEXT_END -->** open roles from **<!-- AUTO:COMPANIES_TEXT_END -->0<!-- AUTO:COMPANIES_TEXT_END -->** companies. 
+🔥 **Updated:** <!-- AUTO:JOBS_24H_START -->12<!-- AUTO:JOBS_24H_END --> in last 24h · <!-- AUTO:JOBS_3D_START -->25<!-- AUTO:JOBS_3D_END --> in 3d · <!-- AUTO:JOBS_7D_START -->78<!-- AUTO:JOBS_7D_END --> in 7d.
+
+*(Legend: 🟢 Yes / 🟡 Likely = historically sponsors H-1B. 🔴 = Unlikely or no sponsorship. A screen, not a guarantee.)*
 
 <!-- AUTO:RECENT_START -->
 | Company | Position | Location | Salary | H-1B | Age |
@@ -1048,49 +1033,22 @@ Latest AI opportunities added to the list, including AI Engineering, Machine Lea
 
 <!-- AUTO:RECENT_END -->
 
-*See the individual job lists for more openings and application links.*
+---
 
-## H-1B Sponsorship Information
+## 🔍 Looking for Advanced Filters?
+This repository is designed for quick browsing via GitHub. If you want to dive deeper, check out our interactive job board:
 
-The H-1B information in this repository is compiled from **historical H-1B filing records, job descriptions, and publicly available company information**. This information is intended as a reference to help international job seekers identify **employers with a history of H-1B sponsorship** — not as a guarantee for any specific role.
-
-Sponsorship availability can change at any time due to hiring priorities, team budgets, role level, or location. Always refer to the employer's official job posting for the most up-to-date requirements.
-
-**A few things to keep in mind:**
-
-- Sponsorship history does not guarantee sponsorship for a specific position.
-- Hiring and visa policies vary by team, role, and location.
-- Confirm sponsorship availability with the recruiter or hiring manager — ideally before applying, and reconfirm during interviews.
-- H-1B information applies to US-based employment, not Canadian positions.
-
-## Looking for More Filters?
-
-The repository is designed for quick browsing. If you need more detailed filters, check out **[SynCareer](https://syncareer.com)**.
+**[SynCareer.com (Free)](https://syncareer.com)**
 
 - Filter jobs by H-1B sponsorship history
 - Search by company and location
 - Compare salary ranges
 - Explore opportunities by job category
 
-## Updates
-
-This repository is maintained and updated regularly.
-
-| Item | Frequency |
-|:---|:---|
-| New job listings | Daily |
-| Job information | Updated as available |
-| Expired positions | Reviewed periodically |
-| Sponsorship information | Based on available historical records |
-
-## Disclaimer
-
-This is an independently maintained job resource. Job availability, salary information, and visa sponsorship policies may change without notice.
-
-Always refer to the employer's official career page for the latest job details and application requirements.
+---
 
 ## About
 
-Maintained by the team at **[SynCareer](https://syncareer.com)**.
+This repository automatically scrapes public job boards (Greenhouse, Workday, Lever, etc.) to collect **Artificial Intelligence, Machine Learning, Generative AI, and related opportunities**.
 
-Building tools to make job hunting easier for international job seekers.
+*Disclaimer: This is an independently maintained job resource. Job availability, salary information, and visa sponsorship policies may change without notice. Always refer to the employer's official career page for the latest details.*
