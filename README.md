@@ -1,14 +1,14 @@
-# Summer 2027 AI Jobs & Internships
+# Summer 2027 AI Internships
 
-🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-08 20:21 EST<!-- AUTO:DATE_END -->.
+🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-08 20:27 EST<!-- AUTO:DATE_END -->.
 
-📊 Tracking **7,698 companies, including FAANG+**. Showing **<!-- AUTO:JOBS_TEXT_START -->641<!-- AUTO:JOBS_TEXT_END --> open roles** from **<!-- AUTO:COMPANIES_TEXT_START -->211<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 **<!-- AUTO:JOBS_24H_START -->8<!-- AUTO:JOBS_24H_END --> today**, <!-- AUTO:JOBS_3D_START -->10<!-- AUTO:JOBS_3D_END --> in 3 days, and <!-- AUTO:JOBS_7D_START -->37<!-- AUTO:JOBS_7D_END --> in 7 days.
+📊 Tracking **7,698 companies, including FAANG+**. Showing **<!-- AUTO:JOBS_TEXT_START -->641<!-- AUTO:JOBS_TEXT_END --> open internship roles** from **<!-- AUTO:COMPANIES_TEXT_START -->211<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 **<!-- AUTO:JOBS_24H_START -->8<!-- AUTO:JOBS_24H_END --> added today**, <!-- AUTO:JOBS_3D_START -->10<!-- AUTO:JOBS_3D_END --> added in the last 3 days, and <!-- AUTO:JOBS_7D_START -->37<!-- AUTO:JOBS_7D_END --> added in the last 7 days.
 
-🎯 This list covers AI, LLM, LLMOps, Machine Learning, and related roles, including internships, new grad and experienced positions. Closed or expired jobs are removed during each update.
+🎯 This list covers AI, LLM, LLMOps, Machine Learning, and related internship positions. Closed or expired jobs are removed during each update.
 
-⚡ All currently open matching roles are listed below. For advanced filters (salary, location, company size), company pages and detailed H-1B sponsorship history, visit [SynCareer.com](https://syncareer.com).
+⚡ All currently open matching internship roles are listed below. For advanced filters (salary, location, company size), company pages and detailed H-1B sponsorship history, visit [SynCareer.com](https://syncareer.com).
 
-**H-1B column:** 🟢 Yes / 🔴 No = whether the employer historically sponsors H-1B visas. A model analyzes each posting; this is an indication, not a guarantee.
+**H-1B column:** 🟢 Yes / 🔴 No = whether the employer historically sponsors H-1B visas. A model reads each posting; this is a screen, not a guarantee.
 
 <!-- AUTO:RECENT_START -->
 | Company | Position | Location | Salary | H-1B | Age |
