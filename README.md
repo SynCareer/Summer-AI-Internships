@@ -1,12 +1,12 @@
 # Summer 2027 AI Internships
 
-🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-08 20:27 EST<!-- AUTO:DATE_END -->.
+🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-08 20:34 EST<!-- AUTO:DATE_END -->.
 
 📊 Tracking **7,698 companies, including FAANG+**. Showing **<!-- AUTO:JOBS_TEXT_START -->641<!-- AUTO:JOBS_TEXT_END --> open internship roles** from **<!-- AUTO:COMPANIES_TEXT_START -->211<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 **<!-- AUTO:JOBS_24H_START -->8<!-- AUTO:JOBS_24H_END --> added today**, <!-- AUTO:JOBS_3D_START -->10<!-- AUTO:JOBS_3D_END --> added in the last 3 days, and <!-- AUTO:JOBS_7D_START -->37<!-- AUTO:JOBS_7D_END --> added in the last 7 days.
 
 🎯 This list covers AI, LLM, LLMOps, Machine Learning, and related internship positions. Closed or expired jobs are removed during each update.
 
-⚡ All currently open matching internship roles are listed below. For advanced filters (salary, location, company size), company pages and detailed H-1B sponsorship history, visit [SynCareer.com](https://syncareer.com).
+⚡ All currently open matching internship roles are listed below. For advanced filters (salary, location, company size), company pages and detailed H-1B sponsorship history, visit [SynCareer.com](https://syncareer.com/?utm_source=github&utm_campaign=ai-Internships).
 
 **H-1B column:** 🟢 Yes / 🔴 No = whether the employer historically sponsors H-1B visas. A model reads each posting; this is a screen, not a guarantee.
 
@@ -656,3 +656,9 @@
 | [**Meta**](https://syncareer.com/company/a100007-meta?utm_source=github) | [Research Scientist Intern, Audio Quality with AI (PhD)](https://syncareer.com/job/d8b04dcc47b1913cec203290ae609c07?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Redmond, Washington | USD 8k - USD 12k | 🟢 | 179d |
 
 <!-- AUTO:RECENT_END -->
+
+## About
+
+Maintained by the team at **[SynCareer](https://syncareer.com/?utm_source=github&utm_campaign=ai-Internships)**.
+
+Building tools to make job hunting easier for international job seekers.
