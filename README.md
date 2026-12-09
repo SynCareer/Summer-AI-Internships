@@ -1,8 +1,8 @@
 # Summer 2027 AI Jobs & Internships
 
-🔍 Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more) and refreshed every hour. Last update: <!-- AUTO:DATE_START -->2026-12-08 19:45 EST<!-- AUTO:DATE_END -->.
+🔍 Read from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more) and refreshed every hour. Last update: <!-- AUTO:DATE_START -->2026-12-08 20:02 EST<!-- AUTO:DATE_END -->.
 
-📊 Showing **<!-- AUTO:JOBS_TEXT_START -->641<!-- AUTO:JOBS_TEXT_END --> open roles** from **<!-- AUTO:COMPANIES_START -->0<!-- AUTO:COMPANIES_END --> companies**: 🔥 <!-- AUTO:JOBS_24H_START -->8<!-- AUTO:JOBS_24H_END --> added in the last 24h, <!-- AUTO:JOBS_3D_START -->10<!-- AUTO:JOBS_3D_END --> in 3d, and <!-- AUTO:JOBS_7D_START -->37<!-- AUTO:JOBS_7D_END --> in 7d. We collect AI Engineering, Machine Learning, Generative AI, and related roles.
+📊 Showing **<!-- AUTO:JOBS_TEXT_START -->641<!-- AUTO:JOBS_TEXT_END --> open roles** from **<!-- AUTO:COMPANIES_TEXT_START -->211<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 <!-- AUTO:JOBS_24H_START -->8<!-- AUTO:JOBS_24H_END --> added in the last 24h, <!-- AUTO:JOBS_3D_START -->10<!-- AUTO:JOBS_3D_END --> in 3d, and <!-- AUTO:JOBS_7D_START -->37<!-- AUTO:JOBS_7D_END --> in 7d. We collect AI Engineering, Machine Learning, Generative AI, and related roles.
 
 ⚡ This list includes all open roles. For advanced filters (by salary, location, company size), company pages and detailed H-1B sponsorship history, visit: [SynCareer.com](https://syncareer.com).
 
