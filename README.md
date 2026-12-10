@@ -1,6 +1,6 @@
 # Summer 2027 AI Internships
 
-🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-10 03:32 EST<!-- AUTO:DATE_END -->.
+🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-10 04:31 EST<!-- AUTO:DATE_END -->.
 
 📊 Tracking **7,698 companies, including FAANG+**. Showing **<!-- AUTO:JOBS_TEXT_START -->724<!-- AUTO:JOBS_TEXT_END --> open internship roles** from **<!-- AUTO:COMPANIES_TEXT_START -->249<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 **<!-- AUTO:JOBS_24H_START -->11<!-- AUTO:JOBS_24H_END --> added today**, <!-- AUTO:JOBS_3D_START -->29<!-- AUTO:JOBS_3D_END --> added in the last 3 days, and <!-- AUTO:JOBS_7D_START -->49<!-- AUTO:JOBS_7D_END --> added in the last 7 days.
 
