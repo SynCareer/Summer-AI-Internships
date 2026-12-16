@@ -1,8 +1,8 @@
 # Summer 2027 AI Internships
 
-🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-16 03:41 EST<!-- AUTO:DATE_END -->.
+🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-16 04:41 EST<!-- AUTO:DATE_END -->.
 
-📊 Tracking **7,698 companies, including FAANG+**. Showing **<!-- AUTO:JOBS_TEXT_START -->733<!-- AUTO:JOBS_TEXT_END --> open internship roles** from **<!-- AUTO:COMPANIES_TEXT_START -->248<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 **<!-- AUTO:JOBS_24H_START -->13<!-- AUTO:JOBS_24H_END --> added today**, <!-- AUTO:JOBS_3D_START -->25<!-- AUTO:JOBS_3D_END --> added in the last 3 days, and <!-- AUTO:JOBS_7D_START -->65<!-- AUTO:JOBS_7D_END --> added in the last 7 days.
+📊 Tracking **7,698 companies, including FAANG+**. Showing **<!-- AUTO:JOBS_TEXT_START -->732<!-- AUTO:JOBS_TEXT_END --> open internship roles** from **<!-- AUTO:COMPANIES_TEXT_START -->247<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 **<!-- AUTO:JOBS_24H_START -->13<!-- AUTO:JOBS_24H_END --> added today**, <!-- AUTO:JOBS_3D_START -->25<!-- AUTO:JOBS_3D_END --> added in the last 3 days, and <!-- AUTO:JOBS_7D_START -->65<!-- AUTO:JOBS_7D_END --> added in the last 7 days.
 
 🎯 This list covers AI, LLM, LLMOps, Machine Learning, and related internship positions. Closed or expired jobs are removed during each update.
 
@@ -301,7 +301,6 @@
 | [**PayPal**](https://syncareer.com/company/a100382-paypal?utm_source=github) | [Machine Learning Engineer Intern - Summer 2027](https://syncareer.com/job/f11225d8f87d06aac85b9cfcec880a42?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | San Jose, California | USD 50-59/hr | 🔴 | 40d |
 | [**PayPal**](https://syncareer.com/company/a100382-paypal?utm_source=github) | [Machine Learning Engineer PhD Intern - Summer 2027](https://syncareer.com/job/3bef763fe380581829e635cecb012550?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | San Jose, California | USD 59-66/hr | 🔴 | 40d |
 | [**NVIDIA**](https://syncareer.com/company/a100001-nvidia?utm_source=github) | [Technical Learning Content Development Intern, Physical AI — Summer 2027](https://syncareer.com/job/f832dda939329f752c23f4e58fd801d0?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Santa Clara, California | USD 20-71/hr | 🟢 | 41d |
-| [**Markel**](https://syncareer.com/company/a100870-markel-group?utm_source=github) | [Markel AI Automation Intern](https://syncareer.com/job/843d3e2d67036675baf867401aa24a69?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Woodland Hills, California | USD 24-28/hr | 🔴 | 41d |
 | [**AstraZeneca**](https://syncareer.com/company/a100042-astrazeneca?utm_source=github) | [Manufacturing Digital and AI Intern](https://syncareer.com/job/75f360663c7ba40953378e8e88456636?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Gaithersburg, Maryland | USD 37-39/hr | 🔴 | 41d |
 | [**Constellation Brands**](https://syncareer.com/company/a100957-constellation-brands?utm_source=github) | [Intern, AI Innovation](https://syncareer.com/job/f7b4d90e6ed6c1aa19f1da700e132461?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Rochester, New York | USD 19-32/hr | 🔴 | 41d |
 | [**IBM**](https://syncareer.com/company/a100043-ibm?utm_source=github) | [Applied Scientist – R&D Internship – 2027](https://syncareer.com/job/5e98eb099c2e1061987ac96a88cc7b9f?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Yorktown Heights, New York | USD 82k - USD 164k | 🟢 | 41d |
