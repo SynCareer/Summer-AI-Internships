@@ -1,8 +1,8 @@
 # Summer 2027 AI Internships
 
-🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-30 06:42 EST<!-- AUTO:DATE_END -->.
+🔍 Curated by **SynCareer** from employers' public job boards (Greenhouse, Workday, Lever, Ashby and more). Free, refreshed hourly. Last update: <!-- AUTO:DATE_START -->2026-12-30 07:41 EST<!-- AUTO:DATE_END -->.
 
-📊 Tracking **7,698 companies, including FAANG+**. Showing **<!-- AUTO:JOBS_TEXT_START -->740<!-- AUTO:JOBS_TEXT_END --> open internship roles** from **<!-- AUTO:COMPANIES_TEXT_START -->248<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 **<!-- AUTO:JOBS_24H_START -->6<!-- AUTO:JOBS_24H_END --> added today**, <!-- AUTO:JOBS_3D_START -->12<!-- AUTO:JOBS_3D_END --> added in the last 3 days, and <!-- AUTO:JOBS_7D_START -->39<!-- AUTO:JOBS_7D_END --> added in the last 7 days.
+📊 Tracking **7,698 companies, including FAANG+**. Showing **<!-- AUTO:JOBS_TEXT_START -->739<!-- AUTO:JOBS_TEXT_END --> open internship roles** from **<!-- AUTO:COMPANIES_TEXT_START -->248<!-- AUTO:COMPANIES_TEXT_END --> companies**: 🔥 **<!-- AUTO:JOBS_24H_START -->6<!-- AUTO:JOBS_24H_END --> added today**, <!-- AUTO:JOBS_3D_START -->12<!-- AUTO:JOBS_3D_END --> added in the last 3 days, and <!-- AUTO:JOBS_7D_START -->39<!-- AUTO:JOBS_7D_END --> added in the last 7 days.
 
 🎯 This list covers AI, LLM, LLMOps, Machine Learning, and related internship positions. Closed or expired jobs are removed during each update.
 
@@ -752,7 +752,6 @@
 | [**Bot Auto**](https://syncareer.com/company/b101736-bot-auto?utm_source=github&utm_campaign=ai-Internships) | [Intern, Deep Learning Engineer](https://syncareer.com/job/4cbfcf5bd572505a03bc38112b4278a8?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Houston, Texas | — | 🟢 | 180d |
 | [**Fortinet**](https://syncareer.com/company/a100360-fortinet?utm_source=github&utm_campaign=ai-Internships) | [Software Development Intern - GenAI](https://syncareer.com/job/522b14393a3c90bf97301cd4bd25a271?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Santa Clara, California | USD 35-45/hr | 🟢 | 180d |
 | [**TikTok**](https://syncareer.com/company/b100012-tiktok?utm_source=github&utm_campaign=ai-Internships) | [Applied Scientist Intern - Trust and Safety (Multimodal Foundation Model) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://syncareer.com/job/b941bfdf7f55aec2f390ba4e34386d88?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | San Jose, California | USD 60-60/hr | 🟢 | 180d |
-| [**IMC Trading**](https://syncareer.com/company/b100446-imc-trading?utm_source=github&utm_campaign=ai-Internships) | [Machine Learning Research Intern - Summer 2027](https://syncareer.com/job/a2f4095c2d7146d38167744435b9d0a2?utm_source=github&utm_campaign=ai-Internships&utm_content=apply) | Chicago, Illinois | USD 300k - USD 300k | 🟢 | 180d |
 
 <!-- AUTO:RECENT_END -->
 
